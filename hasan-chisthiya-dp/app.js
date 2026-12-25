@@ -15,28 +15,28 @@
    * Supported cutout shapes: 'circle' | 'roundedRect' | 'rect'
    * ========================================================================== */
   const FRAME_CONFIG = {
-    canvasWidth: 1080,           // Native width of assets/frame.png
-    canvasHeight: 1080,          // Native height of assets/frame.png
-    frameSrc: './assets/frame.png',
-    bgColor: '#064E3B',          // Deep Emerald backdrop matching the theme
+    canvasWidth: 1081,           // Exact native width of assets/frame.png (1:1 lossless copy)
+    canvasHeight: 1081,          // Exact native height of assets/frame.png
+    frameSrc: './assets/frame.png?v=2',
+    bgColor: '#000000',          // Matches outer corners of assets/frame.png
 
-    // Current placeholder frame circular cutout:
-    //   center = (540, 505), radius = 312 (diameter = 624px)
+    // Official frame circular cutout (inner edge of green ring):
+    //   center = (540, 540), radius = 528 (diameter = 1056px)
     cutout: {
       shape: 'circle',
       cx: 540,
-      cy: 505,
-      radius: 312,
+      cy: 540,
+      radius: 528,
       // Used if you change shape to 'rect' or 'roundedRect':
-      x: 228,
-      y: 193,
-      width: 624,
-      height: 624,
+      x: 12,
+      y: 12,
+      width: 1056,
+      height: 1056,
       borderRadius: 56
     },
 
-    // Safety cap to prevent out-of-memory crashes on older mobile devices
-    maxSourceDim: 2200,
+    // Preserve sharp camera detail even when zoomed (safe under iOS 16.7MP canvas cap)
+    maxSourceDim: 3840,
 
     // Zoom slider range (relative to cover-fit scale = 1.0)
     minZoom: 1,
@@ -310,6 +310,8 @@
     }
 
     if (state.frameReady && state.frameImg) {
+      ctx.imageSmoothingEnabled = true;
+      ctx.imageSmoothingQuality = isExport ? 'high' : 'medium';
       ctx.drawImage(state.frameImg, 0, 0, cw, ch);
     }
   }

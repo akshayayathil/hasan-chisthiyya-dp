@@ -15,11 +15,11 @@
   <meta property="og:description"
     content="ഞാനും പങ്കുചേരുന്നു! Create your campaign DP for the 4th Anniversary & Sanad Conferment in seconds. 100% private.">
   <meta property="og:type" content="website">
-  <meta property="og:image" content="./assets/frame.png">
+  <meta property="og:image" content="./assets/frame.png?v=2">
 
   <!-- Preload critical tiny assets for instant paint on 3G/4G -->
   <link rel="preload" href="./assets/logo.png" as="image">
-  <link rel="preload" href="./assets/frame.png" as="image">
+  <link rel="preload" href="./assets/frame.png?v=2" as="image">
 
   <!-- Lightweight Google Fonts with non-blocking swap & system fallbacks -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -96,8 +96,8 @@
                 </svg>
                 <span class="slot-hint">Your Photo Here</span>
               </div>
-              <img src="./assets/frame.png" alt="Sanad 2027 Common DP Frame Preview" class="mockup-frame-img"
-                width="1080" height="1080">
+              <img src="./assets/frame.png?v=2" alt="Sanad 2027 Common DP Frame Preview" class="mockup-frame-img"
+                width="1081" height="1081">
             </div>
           </div>
 
@@ -145,7 +145,7 @@
               </svg>
               <div>
                 <strong>2027 January 02, 03 (Sat &amp; Sun)</strong>
-                <span>Rajab 24, 25 &bull; റജബ് 24, 25</span>
+                <span>Rajab 23, 24 &bull; റജബ് 23, 24</span>
               </div>
             </div>
             <div class="meta-item">
@@ -230,7 +230,7 @@
 
           <!-- Interactive Live DP Canvas -->
           <div class="canvas-shell">
-            <canvas id="editorCanvas" width="1080" height="1080"
+            <canvas id="editorCanvas" width="1081" height="1081"
               aria-label="Interactive Common DP photo cropper preview"></canvas>
             <div class="touch-tip" id="touchTip">
               <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"
@@ -299,12 +299,12 @@
               Ready to Share &bull; തയ്യാറായി
             </span>
             <h2 id="resultTitle">Your Common DP is Ready!</h2>
-            <p class="panel-subtitle">High-definition 1080&times;1080 PNG &bull; Created privately on your device</p>
+            <p class="panel-subtitle">Full-resolution 1081&times;1081 lossless PNG &bull; Created privately on your device</p>
           </div>
 
           <!-- Actual <img> so iOS Safari / WhatsApp / Instagram users can long-press to save -->
           <div class="result-image-wrap">
-            <img id="resultImg" alt="Your generated Sanad 2027 Common DP" width="1080" height="1080">
+            <img id="resultImg" alt="Your generated Sanad 2027 Common DP" width="1081" height="1081">
           </div>
 
           <!-- iOS / In-App Browser Save Fallback Banner -->
@@ -393,7 +393,7 @@
   </div>
 
   <!-- Offscreen export canvas -->
-  <canvas id="exportCanvas" width="1080" height="1080" hidden></canvas>
+  <canvas id="exportCanvas" width="1081" height="1081" hidden></canvas>
 
   <script src="./app.js" defer></script>
 </body>

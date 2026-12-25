@@ -301,37 +301,38 @@ body {
   aspect-ratio: 1 / 1;
   border-radius: 14px;
   overflow: hidden;
-  background: radial-gradient(circle at 50% 45%, #edf4f1 0%, #d9e6e0 100%);
-  box-shadow: 0 12px 28px rgba(2, 38, 28, 0.2);
+  background: radial-gradient(circle at 50% 40%, #0d6a50 0%, #05382a 100%);
+  box-shadow: 0 12px 28px rgba(2, 38, 28, 0.24);
 }
 
-/* Matches placeholder assets/frame.png circular cutout: cx=540, cy=505, r=312 of 1080 */
+/* Matches assets/frame.png circular cutout: cx=540, cy=540, r=528 of 1080 */
 .mockup-photo-slot {
   position: absolute;
-  left: 21.1%;
-  top: 17.8%;
-  width: 57.8%;
-  height: 57.8%;
+  left: 1.1%;
+  top: 1.1%;
+  width: 97.8%;
+  height: 97.8%;
   border-radius: 50%;
+  padding-bottom: 22%;
   display: flex;
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  color: rgba(6, 78, 59, 0.34);
+  color: rgba(255, 255, 255, 0.28);
   gap: 4px;
 }
 
 .silhouette-icon {
-  width: 52%;
+  width: 34%;
   height: auto;
 }
 
 .slot-hint {
-  font-size: 0.7rem;
+  font-size: 0.72rem;
   font-weight: 700;
   letter-spacing: 0.04em;
   text-transform: uppercase;
-  color: rgba(6, 78, 59, 0.62);
+  color: rgba(255, 255, 255, 0.78);
 }
 
 .mockup-frame-img {
